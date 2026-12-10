@@ -1,0 +1,139 @@
+[2026-12-10T10:51:31.829+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-12-10T10:51:31.830+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-12-10T10:51:31.830+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-12-10T10:51:31.831+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-10T10:51:31.838+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-12-10T10:51:31.907+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    169  0.03s             0           0                                                   0
+/opt/airflow/dags/taxi_ingestion_dag.py         172  0.02s             0           0                                                   0
+================================================================================
+[2026-12-10T10:52:02.341+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    179  0.03s             1           0  0.11s           2026-12-10T10:51:31                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         182  0.01s             1           0  0.09s           2026-12-10T10:51:31                      10
+================================================================================
+[2026-12-10T10:52:21.919+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-12-10T10:52:50.650+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-12-10T10:52:50.652+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-12-10T10:52:50.657+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-12-10T10:52:50.657+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-10T10:52:50.670+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-12-10T10:52:50.788+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    169  0.04s             0           0                                                   0
+/opt/airflow/dags/taxi_ingestion_dag.py         172  0.03s             0           0                                                   0
+================================================================================
+[2026-12-10T10:53:21.144+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    179  0.03s             1           0  0.10s           2026-12-10T10:52:50                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         182  0.01s             1           0  0.08s           2026-12-10T10:52:50                      10
+================================================================================
+[2026-12-10T10:53:51.676+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    189  0.04s             1           0  0.13s           2026-12-10T10:53:21                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         192  0.01s             1           0  0.11s           2026-12-10T10:53:21                      10
+================================================================================
+[2026-12-10T10:54:22.083+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    199  0.03s             1           0  0.13s           2026-12-10T10:53:51                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         202  0.01s             1           0  0.10s           2026-12-10T10:53:51                      10
+================================================================================
+[2026-12-10T10:54:52.534+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    209  0.03s             1           0  0.11s           2026-12-10T10:54:22                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         212  0.01s             1           0  0.09s           2026-12-10T10:54:22                      10
+================================================================================
+[2026-12-10T10:55:22.913+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                       PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py    219  0.04s             1           0  0.13s           2026-12-10T10:54:52                      10
+/opt/airflow/dags/taxi_ingestion_dag.py         222  0.01s             1           0  0.10s           2026-12-10T10:54:52                      10
+================================================================================
+[2026-12-10T10:55:52.984+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.15s           2026-12-10T10:55:23                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.12s           2026-12-10T10:55:23                      10
+================================================================================
+[2026-12-10T10:56:23.451+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.11s           2026-12-10T10:55:54                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.08s           2026-12-10T10:55:54                      10
+================================================================================
+[2026-12-10T10:56:53.857+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.11s           2026-12-10T10:56:24                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.10s           2026-12-10T10:56:24                      10
+================================================================================
+[2026-12-10T10:57:24.194+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.11s           2026-12-10T10:56:54                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.09s           2026-12-10T10:56:54                      10
+================================================================================
+[2026-12-10T10:57:51.591+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-12-10T10:57:51.601+0000] {manager.py:824} INFO - There are 2 files in /opt/airflow/dags
+[2026-12-10T10:57:54.638+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.13s           2026-12-10T10:57:25                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.12s           2026-12-10T10:57:25                      10
+================================================================================
+[2026-12-10T10:58:25.010+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                     PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/taxi_transformation_dag.py                           1           0  0.12s           2026-12-10T10:57:55                      10
+/opt/airflow/dags/taxi_ingestion_dag.py                                1           0  0.10s           2026-12-10T10:57:55                      10
+================================================================================

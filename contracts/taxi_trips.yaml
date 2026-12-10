@@ -1,0 +1,72 @@
+# Data contract: bronze (raw JSON, all values are strings) -> silver (typed, validated).
+# Consumed by taxi_pipeline.transform.engine - no column is hard-coded in the Spark job.
+contract:
+  name: taxi_trips
+  version: 1
+  description: Chicago taxi trips (dataset wrvz-psew), one row per trip.
+
+source:
+  layer: bronze
+  dataset: taxi_trips
+  format: json
+
+target:
+  layer: silver
+  dataset: taxi_trips
+  format: delta
+  partition_by: [trip_month]
+
+# Rows failing any check are written here (raw values + list of failures) instead of silver.
+quarantine:
+  layer: silver
+  dataset: taxi_trips_quarantine
+
+deduplication:
+  keys: [trip_id]
+  order_by: [trip_end_timestamp desc]
+
+quality:
+  # The job fails if more than this share of the input rows is quarantined.
+  max_quarantine_ratio: 0.10
+
+# Supported types: string, int, long, double, boolean, date, timestamp, decimal(p,s)
+# `source` defaults to `name`. `format` applies to date/timestamp. String values are trimmed
+# (blank -> null) unless `trim: false`.
+columns:
+  - {name: trip_id,                 type: string,        nullable: false, description: Unique trip identifier}
+  - {name: taxi_id,                 type: string,        nullable: false, description: Hashed taxi identifier}
+  - {name: trip_start_timestamp,    type: timestamp,     nullable: false, format: "yyyy-MM-dd'T'HH:mm:ss.SSS"}
+  - {name: trip_end_timestamp,      type: timestamp,     nullable: false, format: "yyyy-MM-dd'T'HH:mm:ss.SSS"}
+  - {name: trip_seconds,            type: int,           nullable: false}
+  - {name: trip_miles,              type: double,        nullable: false}
+  - {name: pickup_community_area,   type: int,           nullable: true}
+  - {name: dropoff_community_area,  type: int,           nullable: true}
+  - {name: fare,                    type: "decimal(10,2)", nullable: false}
+  - {name: tips,                    type: "decimal(10,2)", nullable: false}
+  - {name: tolls,                   type: "decimal(10,2)", nullable: false}
+  - {name: extras,                  type: "decimal(10,2)", nullable: false}
+  - {name: trip_total,              type: "decimal(10,2)", nullable: false}
+  - {name: payment_type,            type: string,        nullable: false}
+  - {name: company,                 type: string,        nullable: true}
+  - {name: pickup_latitude,         source: pickup_centroid_latitude,   type: double, nullable: true}
+  - {name: pickup_longitude,        source: pickup_centroid_longitude,  type: double, nullable: true}
+  - {name: dropoff_latitude,        source: dropoff_centroid_latitude,  type: double, nullable: true}
+  - {name: dropoff_longitude,       source: dropoff_centroid_longitude, type: double, nullable: true}
+  - {name: pickup_census_tract,     type: string,        nullable: true}
+  - {name: dropoff_census_tract,    type: string,        nullable: true}
+
+# Evaluated in order, after the columns above are typed. Spark SQL expressions.
+derived_columns:
+  - {name: trip_month,            type: string, nullable: false, expr: "date_format(trip_start_timestamp, 'yyyy-MM')"}
+  - {name: trip_start_date,       type: date,   nullable: false, expr: "to_date(trip_start_timestamp)"}
+  - {name: trip_duration_minutes, type: double, nullable: false, expr: "round(trip_seconds / 60.0, 2)"}
+
+# A rule is a Spark SQL boolean expression that must hold. A null result (e.g. on an
+# optional column) is not a failure - nullability is enforced by the column definitions.
+rules:
+  - {name: non_negative_duration, expr: "trip_seconds >= 0"}
+  - {name: non_negative_distance, expr: "trip_miles >= 0"}
+  - {name: non_negative_amounts,  expr: "fare >= 0 and tips >= 0 and tolls >= 0 and extras >= 0 and trip_total >= 0"}
+  - {name: end_after_start,       expr: "trip_end_timestamp >= trip_start_timestamp"}
+  - {name: pickup_in_chicago_area,  expr: "pickup_latitude between 41 and 43 and pickup_longitude between -89 and -87"}
+  - {name: dropoff_in_chicago_area, expr: "dropoff_latitude between 41 and 43 and dropoff_longitude between -89 and -87"}

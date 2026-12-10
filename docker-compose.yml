@@ -1,0 +1,121 @@
+x-spark-image: &spark-image
+  build:
+    context: ./docker/spark
+  image: taxi-pipeline/spark:3.5.3
+
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: docker/airflow/Dockerfile
+  image: taxi-pipeline/airflow:2.10.5
+  environment: &airflow-env
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "true"
+    AIRFLOW_CONN_SPARK_DEFAULT: '{"conn_type": "spark", "host": "spark://spark-master", "port": 7077}'
+    # Executors connect back to the driver, which runs in the scheduler container
+    SPARK_DRIVER_HOST: airflow-scheduler
+    DATA_DIR: /opt/airflow/data
+    LAKE_DIR: /opt/airflow/data/lake
+    PYTHONPATH: /opt/airflow/src
+    CONTRACTS_DIR: /opt/airflow/contracts
+    SPARK_JOBS_DIR: /opt/airflow/spark_jobs
+  volumes:
+    - ./dags:/opt/airflow/dags
+    - ./src:/opt/airflow/src
+    - ./contracts:/opt/airflow/contracts
+    - ./spark_jobs:/opt/airflow/spark_jobs
+    - ./plugins:/opt/airflow/plugins
+    - ./logs:/opt/airflow/logs
+    # Datalake (bronze/silver/gold Delta tables) - also mounted on spark-worker at the same path
+    - ./data:/opt/airflow/data
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  spark-master:
+    <<: *spark-image
+    command: spark-class org.apache.spark.deploy.master.Master --host spark-master
+    hostname: spark-master
+    ports:
+      - "8082:8080"
+      - "7077:7077"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:8080 >/dev/null"]
+      interval: 5s
+      retries: 12
+    restart: unless-stopped
+
+  spark-worker:
+    <<: *spark-image
+    command: spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment:
+      SPARK_WORKER_CORES: ${SPARK_WORKER_CORES}
+      SPARK_WORKER_MEMORY: ${SPARK_WORKER_MEMORY}
+    volumes:
+      - ./data:/opt/airflow/data
+    depends_on:
+      spark-master:
+        condition: service_healthy
+    restart: unless-stopped
+
+  airflow-init:
+    <<: *airflow-common
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate &&
+        airflow users create --username "${AIRFLOW_ADMIN_USER}" --password "${AIRFLOW_ADMIN_PASSWORD}" \
+          --firstname Admin --lastname User --role Admin --email admin@example.com || true
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    ports:
+      - "8090:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:8080/health"]
+      interval: 10s
+      retries: 10
+      start_period: 30s
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    hostname: airflow-scheduler
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      spark-worker:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  postgres-data:

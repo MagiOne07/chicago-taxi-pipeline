@@ -1,0 +1,98 @@
+[2026-12-10T10:51:31.900+0000] {processor.py:186} INFO - Started process (PID=172) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:51:31.903+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:51:31.911+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:51:31.908+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:51:31.920+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:51:31.944+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:51:31.944+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:51:31.955+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:51:31.955+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:51:31.966+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.073 seconds
+[2026-12-10T10:52:02.350+0000] {processor.py:186} INFO - Started process (PID=182) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:02.353+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:52:02.355+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:02.355+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:02.373+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:02.399+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:02.399+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:52:02.411+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:02.411+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:52:02.425+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.081 seconds
+[2026-12-10T10:52:50.778+0000] {processor.py:186} INFO - Started process (PID=172) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:50.779+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:52:50.783+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:50.783+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:50.796+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:52:50.810+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:50.810+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:52:50.821+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:52:50.821+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:52:50.835+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.062 seconds
+[2026-12-10T10:53:21.151+0000] {processor.py:186} INFO - Started process (PID=182) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:21.152+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:53:21.155+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:21.154+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:21.171+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:21.206+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:21.206+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:53:21.219+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:21.219+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:53:21.237+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.090 seconds
+[2026-12-10T10:53:51.688+0000] {processor.py:186} INFO - Started process (PID=192) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:51.690+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:53:51.694+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:51.694+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:51.708+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:53:51.738+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:51.737+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:53:51.748+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:53:51.748+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:53:51.761+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.080 seconds
+[2026-12-10T10:54:22.089+0000] {processor.py:186} INFO - Started process (PID=202) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:22.090+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:54:22.092+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:22.092+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:22.108+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:22.133+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:22.133+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:54:22.143+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:22.143+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:54:22.155+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.070 seconds
+[2026-12-10T10:54:52.543+0000] {processor.py:186} INFO - Started process (PID=212) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:52.544+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:54:52.546+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:52.546+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:52.564+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:54:52.592+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:52.592+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:54:52.603+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:54:52.603+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:54:52.617+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.081 seconds
+[2026-12-10T10:55:22.924+0000] {processor.py:186} INFO - Started process (PID=222) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:22.926+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:55:22.933+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:22.933+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:22.953+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:22.980+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:22.980+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:55:22.993+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:22.993+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:55:23.014+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.098 seconds
+[2026-12-10T10:55:54.045+0000] {processor.py:186} INFO - Started process (PID=232) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:54.046+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:55:54.049+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:54.049+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:54.062+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:55:54.084+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:54.084+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:55:54.094+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:55:54.094+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:55:54.104+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.064 seconds
+[2026-12-10T10:56:24.513+0000] {processor.py:186} INFO - Started process (PID=242) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:24.514+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:56:24.517+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:24.517+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:24.536+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:24.560+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:24.560+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:56:24.569+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:24.569+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:56:24.581+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.074 seconds
+[2026-12-10T10:56:54.898+0000] {processor.py:186} INFO - Started process (PID=252) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:54.900+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:56:54.903+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:54.903+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:54.919+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:56:54.942+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:54.942+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:56:54.952+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:56:54.952+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:56:54.969+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.077 seconds
+[2026-12-10T10:57:25.235+0000] {processor.py:186} INFO - Started process (PID=262) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:25.237+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:57:25.239+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:25.239+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:25.260+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:25.296+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:25.296+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:57:25.319+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:25.319+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:57:25.334+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.104 seconds
+[2026-12-10T10:57:55.693+0000] {processor.py:186} INFO - Started process (PID=272) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:55.695+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:57:55.697+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:55.697+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:55.712+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:57:55.738+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:55.738+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:57:55.752+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:57:55.752+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:57:55.767+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.080 seconds
+[2026-12-10T10:58:26.082+0000] {processor.py:186} INFO - Started process (PID=282) to work on /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:58:26.084+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/taxi_ingestion_dag.py for tasks to queue
+[2026-12-10T10:58:26.086+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:58:26.086+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:58:26.097+0000] {processor.py:925} INFO - DAG(s) 'taxi_ingestion' retrieved from /opt/airflow/dags/taxi_ingestion_dag.py
+[2026-12-10T10:58:26.128+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:58:26.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-12-10T10:58:26.137+0000] {logging_mixin.py:190} INFO - [2026-12-10T10:58:26.137+0000] {dag.py:4180} INFO - Setting next_dagrun for taxi_ingestion to None, run_after=None
+[2026-12-10T10:58:26.149+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/taxi_ingestion_dag.py took 0.071 seconds

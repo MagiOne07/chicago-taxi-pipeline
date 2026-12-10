@@ -1,0 +1,11 @@
+{
+  "dataset": "taxi_trips",
+  "period": "2023-01",
+  "row_count": 1000,
+  "files": [
+    "part-00000.jsonl.gz"
+  ],
+  "source_url": "https://data.cityofchicago.org/resource/wrvz-psew.json",
+  "where": "trip_start_timestamp between '2023-01-01T00:00:00' and '2023-01-31T23:59:59'",
+  "ingested_at": "2026-12-10T10:47:27.202952+00:00"
+}
